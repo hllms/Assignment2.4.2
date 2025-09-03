@@ -16,7 +16,7 @@
                 Console.WriteLine("Enter a number for the array: ");
                 userArray[i] = Convert.ToInt32(Console.ReadLine());
             }
-            // loop through and calculate the sum of the array the hard way
+            
             int maxNum = 0;
             string index = null;
             for (int i = 0; i < arrayLentgh; i++)
